@@ -158,4 +158,3 @@ Desenvolvido por Denis Henrique Soares
 
 📌 Desenvolvedor de Sistemas (ADS - Anhanguera)  
 📌 Bacharelando em Ciências de Dados (Univesp)  
-📌 Pós Graduando em Inteligência Artificial e Engenharia Robótica (Anhanguera EAD)
