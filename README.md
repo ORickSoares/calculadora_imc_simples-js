@@ -141,7 +141,7 @@ document.addEventListener("keypress", function (e) {
 
 ---
 
-## 📌 Melorias Futuras (roadmap)
+## 📌 Melhorias Futuras (roadmap)
 
 - Destacar campos inválidos visualmente
 - Adicionar animações na interface
